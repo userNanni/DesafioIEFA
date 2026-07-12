@@ -1,4 +1,4 @@
-customtkinter
-openai>=1.0
-python-dotenv
-pypdf
+customtkinter>=5.2,<6
+openai>=1.0,<2
+python-dotenv>=1.0,<2
+pypdf>=4,<7
